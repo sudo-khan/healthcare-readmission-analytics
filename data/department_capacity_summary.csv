@@ -1,0 +1,7 @@
+dept_name,staffed_beds,target_occupancy_pct,avg_occupancy_pct,overcrowded_days,avg_ed_boarding_hrs
+Internal Medicine,110,85.0,90.79,207,17.1
+Cardiology,68,85.0,86.81,121,12.37
+Pulmonology,52,85.0,86.16,119,11.23
+Oncology,44,84.0,82.09,53,7.3
+Neurology,40,83.0,80.2,46,5.94
+Orthopedics,46,82.0,76.01,10,3.61

@@ -1,0 +1,7 @@
+dept_id,dept_name,staffed_beds,target_occupancy_pct,daily_bed_cost_usd,readmission_penalty_usd
+1,Cardiology,68,85.0,2450.0,14800.0
+2,Internal Medicine,110,85.0,1750.0,11200.0
+3,Pulmonology,52,85.0,2100.0,13600.0
+4,Orthopedics,46,82.0,2300.0,12400.0
+5,Oncology,44,84.0,2900.0,16200.0
+6,Neurology,40,83.0,2600.0,15100.0

@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,brier_score,top20_risk_capture_pct
+Logistic Regression,0.8029,0.7309,0.1706,41.57
+HistGradientBoosting,0.7914,0.7132,0.1759,40.34
+Random Forest,0.7844,0.7073,0.1813,40.06

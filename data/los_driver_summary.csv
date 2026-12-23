@@ -1,0 +1,18 @@
+driver,marginal_los_days
+icu_stay_flag,3.297
+admission_type_Emergency,1.695
+discharge_disposition_SNF,1.646
+dept_name_Oncology,1.278
+dept_name_Neurology,0.71
+admission_type_Urgent,0.671
+discharge_disposition_Home Health,0.551
+charlson_index,0.446
+dept_name_Pulmonology,0.268
+diabetes_flag,0.029
+age,0.018
+heart_failure_flag,0.015
+prior_ed_visits_6m,0.008
+copd_flag,-0.004
+discharge_disposition_Home,-0.238
+dept_name_Internal Medicine,-0.497
+dept_name_Orthopedics,-1.712
